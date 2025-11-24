@@ -1,0 +1,5 @@
+{
+  "name": "DocxAutoFill",
+  "description": "Une application purement frontend pour analyser et remplir automatiquement des modèles de documents Word (.docx).",
+  "requestFramePermissions": []
+}
